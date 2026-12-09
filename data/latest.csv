@@ -1,2 +1,2 @@
 timestamp,symbol,monitor_only,status,issues,strikes,current_spread,target_spread,percent_diff,ask_layers,bid_layers,dws,dws_poor,depth_1.25x,depth_1.5x,imbalance_ratio,heavier_side,stale_ob_count,_actionable,_all_issues
-2026-11-25 05:23:06,DOT_USDT,False,Checked,A4:MEDIUM,0,0.305,0.26,17.31,22,22,0.2844,False,$325,$436,1.33,bids,0,[],"[('A4', 'MEDIUM', 'Thin mid-market — depth within spread: $325 (min $5.0K)')]"
+2026-12-09 07:02:16,TRX_USDT,False,Checked,,0,0.305,0.3,1.67,22,22,0.2605,False,$17.7K,$24.8K,1.08,asks,0,[],[]
