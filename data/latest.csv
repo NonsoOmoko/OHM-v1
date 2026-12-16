@@ -1,2 +1,2 @@
 timestamp,symbol,monitor_only,status,issues,strikes,current_spread,target_spread,percent_diff,ask_layers,bid_layers,dws,dws_poor,depth_1.25x,depth_1.5x,imbalance_ratio,heavier_side,stale_ob_count,_actionable,_all_issues
-2026-12-09 07:02:16,TRX_USDT,False,Checked,,0,0.305,0.3,1.67,22,22,0.2605,False,$17.7K,$24.8K,1.08,asks,0,[],[]
+2026-12-16 22:53:02,ETH_USDT,False,Checked,,0,0.3,0.25,20.0,22,22,0.2614,False,$32.2K,$46.4K,1.27,asks,0,[],[]
