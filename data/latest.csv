@@ -1,2 +1,2 @@
 timestamp,symbol,monitor_only,status,issues,strikes,current_spread,target_spread,percent_diff,ask_layers,bid_layers,dws,dws_poor,depth_1.25x,depth_1.5x,imbalance_ratio,heavier_side,stale_ob_count,_actionable,_all_issues
-2026-12-26 15:22:15,LTC_USDT,False,Checked,A2:HIGH,0,0.628,0.3,109.33,22,22,0.3965,False,$10.2K,$10.2K,1.33,bids,0,[],"[('A2', 'HIGH', 'Spread 0.628% vs target 0.3% (diff +109.3%) | DWS: 0.3965 (ok — strike skipped)')]"
+2026-12-26 19:58:40,BCH_USDT,False,Checked,A4:MEDIUM,0,0.301,0.26,15.77,22,22,0.2622,False,$1.3K,$1.6K,2.68,asks,0,[],"[('A4', 'MEDIUM', 'Thin mid-market — depth within spread: $1.3K (min $5.0K)')]"
