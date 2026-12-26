@@ -1,3 +1,2 @@
 timestamp,symbol,monitor_only,status,issues,strikes,current_spread,target_spread,percent_diff,ask_layers,bid_layers,dws,dws_poor,depth_1.25x,depth_1.5x,imbalance_ratio,heavier_side,stale_ob_count,_actionable,_all_issues
-2026-12-24 20:03:40,XLM_USDT,False,Checked,A4:MEDIUM,0,0.331,0.3,10.33,22,22,0.3934,False,$325,$398,15.77,asks,0,[],"[('A4', 'MEDIUM', 'Thin mid-market — depth within spread: $325 (min $5.0K)')]"
-2026-12-24 20:04:20,XRP_USDT,False,Warning,A2:HIGH,1,1.405,0.3,368.33,13,19,0.9032,True,$15.7K,$15.7K,1.01,bids,0,"[('A2', 'HIGH', 'Spread 1.405% vs target 0.3% (diff +368.3%) | DWS: 0.9032 (poor — strike counted)')]","[('A2', 'HIGH', 'Spread 1.405% vs target 0.3% (diff +368.3%) | DWS: 0.9032 (poor — strike counted)')]"
+2026-12-26 15:22:15,LTC_USDT,False,Checked,A2:HIGH,0,0.628,0.3,109.33,22,22,0.3965,False,$10.2K,$10.2K,1.33,bids,0,[],"[('A2', 'HIGH', 'Spread 0.628% vs target 0.3% (diff +109.3%) | DWS: 0.3965 (ok — strike skipped)')]"
