@@ -1,2 +1,2 @@
 timestamp,symbol,monitor_only,status,issues,strikes,current_spread,target_spread,percent_diff,ask_layers,bid_layers,dws,dws_poor,depth_1.25x,depth_1.5x,imbalance_ratio,heavier_side,stale_ob_count,_actionable,_all_issues
-2026-12-26 19:58:40,BCH_USDT,False,Checked,A4:MEDIUM,0,0.301,0.26,15.77,22,22,0.2622,False,$1.3K,$1.6K,2.68,asks,0,[],"[('A4', 'MEDIUM', 'Thin mid-market — depth within spread: $1.3K (min $5.0K)')]"
+2026-12-28 22:02:03,XRP_USDT,False,Warning,A2:HIGH,2,1.647,0.3,449.0,15,17,0.9942,True,$17.1K,$17.1K,1.01,bids,0,"[('A2', 'HIGH', 'Spread 1.647% vs target 0.3% (diff +449.0%) | DWS: 0.9942 (poor — strike counted)')]","[('A2', 'HIGH', 'Spread 1.647% vs target 0.3% (diff +449.0%) | DWS: 0.9942 (poor — strike counted)')]"
